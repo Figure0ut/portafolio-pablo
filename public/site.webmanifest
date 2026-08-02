@@ -1,0 +1,14 @@
+{
+  "name": "Pablo Bernal - Software Engineer & Full Stack Developer",
+  "short_name": "Pablo Bernal",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#020617",
+  "background_color": "#020617",
+  "display": "standalone"
+}

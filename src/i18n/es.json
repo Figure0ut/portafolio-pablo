@@ -1,0 +1,64 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "projects": "Case Studies",
+    "experience": "Experiencia",
+    "tech": "Tecnologías",
+    "education": "Educación",
+    "contact": "Contacto",
+    "resume": "CV",
+    "terminal": "Terminal"
+  },
+  "hero": {
+    "badge": "Disponible para roles de Ingeniería de Software & Full Stack",
+    "greeting": "Hola, soy",
+    "role": "Software Engineer & Full Stack Developer",
+    "subrole": "Bilingüe (Inglés C1) • React • Java • Python • IA",
+    "description": "Desarrollando aplicaciones web full-stack resilientes, microservicios backend escalables e integraciones con IA. Combinando una sólida base técnica en ingeniería con comunicación asertiva forjada en la interpretación médica.",
+    "cta": {
+      "projects": "Ver Case Studies",
+      "contact": "Contáctame",
+      "terminal": "Abrir Terminal Interactiva",
+      "github": "Perfil de GitHub",
+      "linkedin": "Perfil de LinkedIn"
+    },
+    "metrics": {
+      "exp": "Años en Software",
+      "csat": "+97% CSAT Score",
+      "bilingual": "Inglés C1 Certificado",
+      "status": "Disponible para Contratación"
+    }
+  },
+  "about": {
+    "tagline": "INGENIERÍA Y COMUNICACIÓN ASERTIVA",
+    "title": "Conectando Innovación Técnica e Impacto de Negocio",
+    "card1Title": "Intérprete Bilingüe Médico y Técnico",
+    "card1Desc": "Más de 2 años de experiencia en comunicación crítica de alta presión (Inglés C1). Traduciendo lógica compleja en acciones claras y precisas.",
+    "card2Title": "Arquitecturas Full-Stack Robustas",
+    "card2Desc": "Dominio de React, Java, Spring Boot, Python y FastAPI. Diseño de código limpio, migración de sistemas legados y arquitectura de sistemas POS a la medida.",
+    "card3Title": "Integración de IA y Data Science",
+    "card3Desc": "Construcción de analítica predictiva y automatización de procesos impulsados por Google Gemini AI, PostgreSQL y Docker."
+  },
+  "projects": {
+    "tagline": "CASE STUDIES & PRODUCTOS",
+    "title": "Proyectos Destacados de Software",
+    "problem": "Problema Operacional",
+    "solution": "Solución y Arquitectura",
+    "metrics": "Impacto de Negocio",
+    "liveDemo": "Demo en Vivo",
+    "githubRepo": "Repositorio GitHub"
+  },
+  "theme": {
+    "light": "Cambiar a Modo Claro",
+    "dark": "Cambiar a Modo Oscuro"
+  },
+  "language": {
+    "en": "Inglés",
+    "es": "Español"
+  },
+  "footer": {
+    "tagline": "Pablo Bernal — Software Engineer, Full Stack Developer e Intérprete Bilingüe.",
+    "rights": "Todos los derechos reservados.",
+    "builtWith": "Creado con React 19, Tailwind v4 y Framer Motion"
+  }
+}
