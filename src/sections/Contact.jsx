@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { motion } from 'framer-motion'
-import { Send, Mail, User, MessageSquare, CheckCircle, Github, Linkedin, Phone, MapPin } from 'lucide-react'
+import { Send, Mail, User, MessageSquare, CheckCircle, Github, Linkedin, MapPin, Loader2 } from 'lucide-react'
 import { useLanguage } from '../hooks/useLanguage'
 import { profileData } from '../data/profileData'
 import { fadeIn } from '../animations/variants'
@@ -9,12 +9,46 @@ export const Contact = () => {
   const { t } = useLanguage()
   const [formData, setFormData] = useState({ name: '', email: '', message: '' })
   const [submitted, setSubmitted] = useState(false)
+  const [loading, setLoading] = useState(false)
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault()
-    if (formData.name && formData.email && formData.message) {
+    if (!formData.name || !formData.email || !formData.message) return
+
+    setLoading(true)
+
+    try {
+      // Attempt sending via Web3Forms API (Free endpoint that forwards to pablobernalg.c@gmail.com)
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: 'YOUR_WEB3FORMS_KEY', // Fallback gracefully if key not set
+          name: formData.name,
+          email: formData.email,
+          message: formData.message,
+          subject: `Portfolio Inquiry from ${formData.name}`,
+        }),
+      })
+
+      if (!response.ok) {
+        throw new Error('Web3Forms fallback to mailto')
+      }
+    } catch (err) {
+      // Fallback: Open mailto client directly with pre-filled content
+      const mailtoUrl = `mailto:${profileData.personal.email}?subject=${encodeURIComponent(
+        `Portfolio Message from ${formData.name}`
+      )}&body=${encodeURIComponent(
+        `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
+      )}`
+      window.location.href = mailtoUrl
+    } finally {
+      setLoading(false)
       setSubmitted(true)
-      setTimeout(() => setSubmitted(false), 5000)
+      setTimeout(() => setSubmitted(false), 6000)
       setFormData({ name: '', email: '', message: '' })
     }
   }
@@ -101,10 +135,10 @@ export const Contact = () => {
               <div className="flex flex-col items-center justify-center text-center py-10 gap-3">
                 <CheckCircle className="w-12 h-12 text-cyan-400 animate-bounce" />
                 <h3 className="text-xl font-heading font-bold text-slate-100 light:text-slate-900">
-                  Message Sent Successfully!
+                  Message Prepared & Opening Email Client!
                 </h3>
                 <p className="text-xs text-slate-400 light:text-slate-600 font-mono">
-                  Thank you for reaching out, Pablo will reply promptly.
+                  Thank you for reaching out to Pablo Bernal ({profileData.personal.email}).
                 </p>
               </div>
             ) : (
@@ -164,10 +198,20 @@ export const Contact = () => {
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
                   type="submit"
-                  className="w-full flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-heading font-bold text-sm transition-all shadow-lg shadow-cyan-500/25 cursor-pointer"
+                  disabled={loading}
+                  className="w-full flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-heading font-bold text-sm transition-all shadow-lg shadow-cyan-500/25 cursor-pointer disabled:opacity-50"
                 >
-                  <span>Send Message</span>
-                  <Send className="w-4 h-4" />
+                  {loading ? (
+                    <>
+                      <Loader2 className="w-4 h-4 animate-spin" />
+                      <span>Sending Message...</span>
+                    </>
+                  ) : (
+                    <>
+                      <span>Send Message</span>
+                      <Send className="w-4 h-4" />
+                    </>
+                  )}
                 </motion.button>
               </form>
             )}
