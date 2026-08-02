@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { motion } from 'framer-motion'
-import { Send, Mail, User, MessageSquare, CheckCircle, Github, Linkedin, MapPin, Loader2 } from 'lucide-react'
+import { Send, Mail, User, MessageSquare, CheckCircle, Github, Linkedin, MapPin, Loader2, AlertCircle } from 'lucide-react'
 import { useLanguage } from '../hooks/useLanguage'
 import { profileData } from '../data/profileData'
 import { fadeIn } from '../animations/variants'
@@ -10,46 +10,47 @@ export const Contact = () => {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' })
   const [submitted, setSubmitted] = useState(false)
   const [loading, setLoading] = useState(false)
+  const [error, setError] = useState('')
 
   const handleSubmit = async (e) => {
     e.preventDefault()
     if (!formData.name || !formData.email || !formData.message) return
 
     setLoading(true)
+    setError('')
 
     try {
-      // Attempt sending via Web3Forms API (Free endpoint that forwards to pablobernalg.c@gmail.com)
-      const response = await fetch('https://api.web3forms.com/submit', {
+      // Send directly via FormSubmit AJAX service to pablobernalg.c@gmail.com
+      const response = await fetch(`https://formsubmit.co/ajax/${profileData.personal.email}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          Accept: 'application/json',
+          'Accept': 'application/json'
         },
         body: JSON.stringify({
-          access_key: 'YOUR_WEB3FORMS_KEY', // Fallback gracefully if key not set
           name: formData.name,
           email: formData.email,
           message: formData.message,
-          subject: `Portfolio Inquiry from ${formData.name}`,
-        }),
+          _subject: `New Portfolio Contact from ${formData.name} (Figure0ut)`,
+          _template: 'table',
+          _captcha: 'false'
+        })
       })
 
-      if (!response.ok) {
-        throw new Error('Web3Forms fallback to mailto')
+      const data = await response.json()
+
+      if (response.ok || data.success === 'true') {
+        setSubmitted(true)
+        setFormData({ name: '', email: '', message: '' })
+        setTimeout(() => setSubmitted(false), 7000)
+      } else {
+        throw new Error(data.message || 'Failed to submit form')
       }
     } catch (err) {
-      // Fallback: Open mailto client directly with pre-filled content
-      const mailtoUrl = `mailto:${profileData.personal.email}?subject=${encodeURIComponent(
-        `Portfolio Message from ${formData.name}`
-      )}&body=${encodeURIComponent(
-        `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
-      )}`
-      window.location.href = mailtoUrl
+      console.error('Contact Form Error:', err)
+      setError('Could not send message automatically. Please email pablobernalg.c@gmail.com directly.')
     } finally {
       setLoading(false)
-      setSubmitted(true)
-      setTimeout(() => setSubmitted(false), 6000)
-      setFormData({ name: '', email: '', message: '' })
     }
   }
 
@@ -123,7 +124,7 @@ export const Contact = () => {
             </div>
           </motion.div>
 
-          {/* Contact Form */}
+          {/* Contact Form Card */}
           <motion.div
             initial="hidden"
             whileInView="show"
@@ -135,14 +136,21 @@ export const Contact = () => {
               <div className="flex flex-col items-center justify-center text-center py-10 gap-3">
                 <CheckCircle className="w-12 h-12 text-cyan-400 animate-bounce" />
                 <h3 className="text-xl font-heading font-bold text-slate-100 light:text-slate-900">
-                  Message Prepared & Opening Email Client!
+                  Message Sent Successfully!
                 </h3>
                 <p className="text-xs text-slate-400 light:text-slate-600 font-mono">
-                  Thank you for reaching out to Pablo Bernal ({profileData.personal.email}).
+                  Thank you for reaching out! Your message has been sent directly to Pablo Bernal's inbox ({profileData.personal.email}).
                 </p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-6">
+                {error && (
+                  <div className="flex items-center gap-2 p-3 rounded-xl bg-red-500/10 border border-red-500/30 text-red-400 text-xs font-mono">
+                    <AlertCircle className="w-4 h-4 shrink-0" />
+                    <span>{error}</span>
+                  </div>
+                )}
+
                 <div>
                   <label className="block text-xs font-mono text-slate-300 light:text-slate-700 mb-2">
                     NAME
