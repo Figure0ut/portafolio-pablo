@@ -27,7 +27,7 @@
 Rather than simple card displays, every project is presented as an enterprise case study:
 - **StockAI**: Enterprise Inventory & Predictive Analytics with Google Gemini AI & SQLite.
 - **Zénika Club**: Full-Stack Platform Migration & System Management (React, Java, Spring Boot, PostgreSQL).
-- **La Parrillita POS System**: Real-time inventory tracking & revenue loss margin reduction (Python, FastAPI, PostgreSQL).
+- **La Parrillita POS System**: Real-time inventory tracking & revenue loss margin reduction (Python, Django REST Framework, PostgreSQL, React).
 
 ### 🖥️ Interactive CLI Terminal (`figure0ut@dev:~$`)
 - Built-in floating terminal modal accessible via navbar or hotkeys.
@@ -63,7 +63,7 @@ Rather than simple card displays, every project is presented as an enterprise ca
 
 ### Backend & AI Ecosystem (Demonstrated in Case Studies)
 - **Languages**: Python, Java, JavaScript/TypeScript, SQL
-- **Frameworks**: FastAPI, Spring Boot, React
+- **Frameworks**: FastAPI, Django REST Framework, Spring Boot, React
 - **AI & Data**: Google Gemini AI API, PostgreSQL, Data Science Analytics
 - **Infrastructure & Tools**: Docker, Git, Linux, Vercel, GitHub Actions
 

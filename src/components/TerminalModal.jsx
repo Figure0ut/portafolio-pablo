@@ -134,13 +134,13 @@ export const TerminalModal = ({ isOpen, onClose }) => {
             text: `Featured Case Studies:
   1. StockAI      - Centralized Inventory & Predictive Analytics (React, FastAPI, Gemini AI, SQLite) -> ${profileData.projects[0].liveDemo}
   2. Zénika Club  - Enterprise Platform Migration & Custom Management (React, Java, Spring, Postgres)
-  3. POS System   - Point of Sale & Loss Margin Optimization (Python, FastAPI, Postgres)`,
+  3. POS System   - Point of Sale & Loss Margin Optimization (Python, Django REST Framework, Postgres)`,
           })
           break
         case 'skills':
           newHistory.push({
             type: 'output',
-            text: 'Languages: Python, Java, JavaScript/TypeScript, SQL\nFrameworks: React 19, Spring Boot, FastAPI, Tailwind CSS v4\nInfrastructure & AI: Docker, PostgreSQL, Gemini AI, Git, Linux',
+            text: 'Languages: Python, Java, JavaScript/TypeScript, SQL\nFrameworks: React 19, Spring Boot, FastAPI, Django REST Framework, Tailwind CSS v4\nInfrastructure & AI: Docker, PostgreSQL, Gemini AI, Git, Linux',
           })
           break
         case 'contact':

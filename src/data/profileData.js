@@ -72,7 +72,7 @@ export const profileData = {
         en: 'Led backend development of a custom POS system with tight inventory controls, real-time sales logging, and automated administrative reports.',
         es: 'Lideró el desarrollo backend de un sistema POS a la medida con control estricto de inventario, registro de ventas en tiempo real y reportes automáticos.',
       },
-      architecture: ['Python', 'FastAPI', 'PostgreSQL', 'Docker', 'Git'],
+      architecture: ['Python', 'Django REST Framework', 'PostgreSQL', 'React', 'Heroku'],
       metrics: {
         en: 'Significantly reduced loss margins and enhanced administrative productivity.',
         es: 'Redujo significativamente los márgenes de pérdida y aumentó la productividad administrativa.',
@@ -129,7 +129,7 @@ export const profileData = {
         en: 'Led development of a POS system with full inventory integration, reducing revenue loss margins and operational overhead.',
         es: 'Lideró el desarrollo backend de un sistema POS con integración total de inventario, reduciendo pérdidas y tiempo administrativo.',
       },
-      skills: ['Python', 'FastAPI', 'POS Architecture', 'Inventory Integration'],
+      skills: ['Python', 'Django REST Framework', 'POS Architecture', 'Inventory Integration'],
     },
   ],
   education: [
