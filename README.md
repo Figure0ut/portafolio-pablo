@@ -25,7 +25,7 @@
 
 ### 💼 Product-Grade Case Studies
 Rather than simple card displays, every project is presented as an enterprise case study:
-- **StockAI**: Enterprise Inventory & Predictive Analytics with Google Gemini AI & Docker.
+- **StockAI**: Enterprise Inventory & Predictive Analytics with Google Gemini AI & SQLite.
 - **Zénika Club**: Full-Stack Platform Migration & System Management (React, Java, Spring Boot, PostgreSQL).
 - **La Parrillita POS System**: Real-time inventory tracking & revenue loss margin reduction (Python, FastAPI, PostgreSQL).
 
@@ -145,7 +145,7 @@ Whenever code is pushed to the `main` branch, GitHub Actions will:
 
 ## 🧑‍💻 About Pablo Bernal (Figure0ut)
 
-Software Engineer student at **Tecnológico de Antioquia** and **Universidad Nacional de Colombia** with bilingual C1 proficiency (Cambridge FCE Certified). Combining medical & technical interpretation experience with scalable backend and full-stack software development.
+Software Engineering student at **Tecnológico de Antioquia** (previously **Universidad Nacional de Colombia**) with bilingual C2 proficiency (EF SET; Cambridge B2 First at C1, the exam's highest result). Combining medical & technical interpretation experience with scalable backend and full-stack software development.
 
 - **Email**: `pablobernalg.c@gmail.com`
 - **LinkedIn**: [linkedin.com/in/pablobernal-dev](https://www.linkedin.com/in/pablobernal-dev/)

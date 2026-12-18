@@ -48,7 +48,7 @@ export const About = () => {
             </p>
             <div className="mt-auto pt-2 flex items-center gap-2 text-xs font-mono text-cyan-400">
               <CheckCircle2 className="w-4 h-4" />
-              <span>Cambridge FCE C1 Certified</span>
+              <span>EF SET C2 · Cambridge B2 First (C1)</span>
             </div>
           </motion.div>
 

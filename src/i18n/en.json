@@ -13,7 +13,7 @@
     "badge": "Available for Full-Stack & Software Engineering Roles",
     "greeting": "Hello, I'm",
     "role": "Software Engineer & Full Stack Developer",
-    "subrole": "Bilingual (English C1) • React • Java • Python • AI",
+    "subrole": "Bilingual (English C2) • React • Java • Python • AI",
     "description": "Building resilient full-stack web applications, scalable backend microservices, and AI integrations. Combining a solid software engineering foundation with assertive communication forged in medical interpretation.",
     "cta": {
       "projects": "View Case Studies",
@@ -25,7 +25,7 @@
     "metrics": {
       "exp": "Years Software Dev",
       "csat": "+97% CSAT Score",
-      "bilingual": "English C1 Certified",
+      "bilingual": "English C2 (EF SET)",
       "status": "Available for Hire"
     }
   },
@@ -33,7 +33,7 @@
     "tagline": "ENGINEERING & ASSERTIVE COMMUNICATION",
     "title": "Bridging Technical Innovation & Business Impact",
     "card1Title": "Bilingual Medical & Tech Interpreter",
-    "card1Desc": "Over 2 years of high-pressure, critical communication experience (English C1). Translating complex domain logic into clear, assertive action.",
+    "card1Desc": "Over 2 years of high-pressure, critical communication experience (English C2). Translating complex domain logic into clear, assertive action.",
     "card2Title": "Robust Full-Stack Architectures",
     "card2Desc": "Proficient in React, Java, Spring Boot, Python, and FastAPI. Designing clean code systems, legacy platform migrations, and custom POS architectures.",
     "card3Title": "AI & Data Science Integrations",

@@ -9,7 +9,7 @@ export const Hero = ({ onOpenTerminal }) => {
   const { t } = useLanguage()
 
   const techBadges = [
-    'Python', 'Java', 'Spring Boot', 'React', 'FastAPI', 'Gemini AI', 'Docker', 'PostgreSQL', 'English C1'
+    'Python', 'Java', 'Spring Boot', 'React', 'FastAPI', 'Gemini AI', 'Docker', 'PostgreSQL', 'English C2'
   ]
 
   return (
@@ -59,7 +59,7 @@ export const Hero = ({ onOpenTerminal }) => {
             </span>
             <span className="text-slate-600 light:text-slate-400">•</span>
             <span className="flex items-center gap-1.5 text-emerald-400">
-              <Globe className="w-5 h-5" /> Bilingual (English C1)
+              <Globe className="w-5 h-5" /> Bilingual (English C2)
             </span>
           </motion.div>
 
@@ -142,7 +142,7 @@ export const Hero = ({ onOpenTerminal }) => {
               <span className="text-xs text-slate-400 light:text-slate-600 mt-1">{t('hero.metrics.csat')}</span>
             </div>
             <div className="glass-card p-4 rounded-2xl flex flex-col items-center">
-              <span className="text-2xl sm:text-3xl font-heading font-black text-blue-400">C1 Advanced</span>
+              <span className="text-2xl sm:text-3xl font-heading font-black text-blue-400">C2 Proficient</span>
               <span className="text-xs text-slate-400 light:text-slate-600 mt-1">{t('hero.metrics.bilingual')}</span>
             </div>
             <div className="glass-card p-4 rounded-2xl flex flex-col items-center">

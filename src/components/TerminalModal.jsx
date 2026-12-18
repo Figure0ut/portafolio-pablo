@@ -132,7 +132,7 @@ export const TerminalModal = ({ isOpen, onClose }) => {
           newHistory.push({
             type: 'output',
             text: `Featured Case Studies:
-  1. StockAI      - Centralized Inventory & Predictive Analytics (React, FastAPI, Gemini AI, Docker) -> ${profileData.projects[0].liveDemo}
+  1. StockAI      - Centralized Inventory & Predictive Analytics (React, FastAPI, Gemini AI, SQLite) -> ${profileData.projects[0].liveDemo}
   2. Zénika Club  - Enterprise Platform Migration & Custom Management (React, Java, Spring, Postgres)
   3. POS System   - Point of Sale & Loss Margin Optimization (Python, FastAPI, Postgres)`,
           })

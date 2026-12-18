@@ -9,11 +9,11 @@ export const profileData = {
     github: 'https://github.com/Figure0ut',
     linkedin: 'https://www.linkedin.com/in/pablobernal-dev/',
     location: 'Medellín, Colombia',
-    englishLevel: 'C1 Advanced (FCE Certified - Cambridge)',
+    englishLevel: 'C2 Proficient (EF SET) · Cambridge B2 First (C1, highest result)',
   },
   summary: {
-    en: 'Full-Stack Developer & Software Engineering student known online as Figure0ut. Combining bilingual proficiency (English C1) and high-pressure domain experience with a passion for robust architectures (React, Java, Spring Boot, Python, FastAPI, Gemini AI).',
-    es: 'Desarrollador Full-Stack y estudiante de Ingeniería de Software conocido como Figure0ut. Combinando dominio bilingüe (Inglés C1) y experiencia en alta presión con pasión por arquitecturas robustas (React, Java, Spring Boot, Python, FastAPI, Gemini AI).',
+    en: 'Full-Stack Developer & Software Engineering student known online as Figure0ut. Combining bilingual proficiency (English C2) and high-pressure domain experience with a passion for robust architectures (React, Java, Spring Boot, Python, FastAPI, Gemini AI).',
+    es: 'Desarrollador Full-Stack y estudiante de Ingeniería de Software conocido como Figure0ut. Combinando dominio bilingüe (Inglés C2) y experiencia en alta presión con pasión por arquitecturas robustas (React, Java, Spring Boot, Python, FastAPI, Gemini AI).',
   },
   projects: [
     {
@@ -30,7 +30,7 @@ export const profileData = {
         en: 'Engineered a modern web platform integrating Gemini AI to analyze consumption trends, predict stockout timelines, and automate purchase orders.',
         es: 'Se diseñó una plataforma web moderna integrando Gemini AI para analizar tendencias de consumo, predecir tiempos de desabastecimiento y automatizar órdenes de compra.',
       },
-      architecture: ['React 19', 'FastAPI', 'Gemini AI', 'Docker', 'PostgreSQL', 'Vercel'],
+      architecture: ['React 19', 'FastAPI', 'SQLAlchemy', 'SQLite', 'Gemini AI', 'Vercel'],
       metrics: {
         en: 'Reduced inventory forecasting overhead and prevented stockouts in real-time.',
         es: 'Redujo el tiempo de proyección de inventario y previno desabastecimientos en tiempo real.',
@@ -51,7 +51,7 @@ export const profileData = {
         en: 'Developed a tailored management platform from scratch, eliminating legacy tech debt, optimizing database interactions, and implementing an intuitive UX.',
         es: 'Desarrollo integral de un sistema de gestión a la medida, eliminando deuda técnica, optimizando consultas y ofreciendo una UX intuitiva.',
       },
-      architecture: ['React', 'Java', 'Spring Boot', 'PostgreSQL', 'Tailwind CSS'],
+      architecture: ['React', 'Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Tailwind CSS'],
       metrics: {
         en: 'Replaced legacy platform with 0% data loss and zero operational downtime.',
         es: 'Reemplazó la plataforma anterior con 0% pérdida de datos y cero tiempo de inactividad.',
@@ -99,12 +99,12 @@ export const profileData = {
         en: 'Provided high-quality consecutive interpretation services for multiple industries including banking, medical, and accounting. Ensured maximum accuracy and assertiveness during critical messaging under high-pressure scenarios.',
         es: 'Interpretación consecutiva de alta calidad para banca, medicina y contabilidad. Garantiza máxima precisión y asertividad en llamadas críticas bajo alta presión.',
       },
-      skills: ['Assertive Communication', 'English C1', 'High-Pressure Resolution', 'Medical & Technical Terms'],
+      skills: ['Assertive Communication', 'English C2', 'High-Pressure Resolution', 'Medical & Technical Terms'],
     },
     {
       role: { en: 'Customer Service Agent', es: 'Agente de Servicio al Cliente' },
       company: 'iQor — Medellín, Colombia',
-      period: 'Oct 2026 – Jan 2027',
+      period: 'Oct 2025 – Jan 2026',
       description: {
         en: 'Managed high-volume customer line for Walmart handling 100+ daily calls. Maintained top efficiency with an average handling time under 3:30 and a customer satisfaction (CSAT) score above 97%.',
         es: 'Gestión de línea de alto volumen para Walmart (+100 llamadas diarias). Tiempo promedio de atención por debajo de 3:30 y satisfacción del cliente (CSAT) superior al 97%.',
@@ -146,9 +146,10 @@ export const profileData = {
   ],
   certifications: [
     { name: 'Cisco HTML', issuer: 'Cisco', year: '2026', badge: 'Web Ops' },
-    { name: 'Cloud Architecture', issuer: 'Talento Tech', year: '2025', badge: 'Cloud' },
-    { name: 'Introduction to Data Science', issuer: 'Universidad Nacional (UM)', year: '2025', badge: 'Data' },
+    { name: 'Cloud Architecture', issuer: 'Talento Tech (Universidad de Antioquia)', year: '2025', badge: 'Cloud' },
+    { name: 'Introduction to Data Science in Python', issuer: 'University of Michigan', year: '2025', badge: 'Data' },
     { name: 'CyberSecurity Certification', issuer: 'IAEA', year: '2024', badge: 'Security' },
-    { name: 'First Certificate in English (FCE C1)', issuer: 'Cambridge Assessment', year: '2023', badge: 'Bilingual C1' },
+    { name: 'EF SET English Certificate 76/100 (C2 Proficient)', issuer: 'EF SET', year: '2025', badge: 'English C2' },
+    { name: 'B2 First (C1 result, highest possible)', issuer: 'Cambridge Assessment', year: '2023', badge: 'English C1' },
   ],
 }
