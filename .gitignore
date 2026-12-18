@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Build output (GitHub Actions builds and deploys dist/)
+dist/
+
+# Env and OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log

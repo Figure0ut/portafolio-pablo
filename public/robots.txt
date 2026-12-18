@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pablobernal.dev/sitemap.xml
+Sitemap: https://figure0ut.github.io/portafolio-pablo/sitemap.xml

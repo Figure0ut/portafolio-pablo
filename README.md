@@ -13,9 +13,10 @@
 
 ## 🌟 Live Demo & Brand
 
-- **Production Website**: [https://stock-ai-phi-beryl.vercel.app/](https://stock-ai-phi-beryl.vercel.app/) *(Featured Case Study)*
+- **Production Website**: [figure0ut.github.io/portafolio-pablo](https://figure0ut.github.io/portafolio-pablo/)
+- **Featured Case Study (StockAI)**: [stock-ai-phi-beryl.vercel.app](https://stock-ai-phi-beryl.vercel.app/)
 - **GitHub Handle**: [@Figure0ut](https://github.com/Figure0ut)
-- **LinkedIn**: [Pablo Bernal García](https://www.linkedin.com/in/pablo-bernal-garc%C3%ADa-7a5472246/)
+- **LinkedIn**: [Pablo Bernal García](https://www.linkedin.com/in/pablobernal-dev/)
 - **Contact**: `pablobernalg.c@gmail.com`
 
 ---
@@ -147,7 +148,7 @@ Whenever code is pushed to the `main` branch, GitHub Actions will:
 Software Engineer student at **Tecnológico de Antioquia** and **Universidad Nacional de Colombia** with bilingual C1 proficiency (Cambridge FCE Certified). Combining medical & technical interpretation experience with scalable backend and full-stack software development.
 
 - **Email**: `pablobernalg.c@gmail.com`
-- **LinkedIn**: [linkedin.com/in/pablo-bernal-garcía-7a5472246](https://www.linkedin.com/in/pablo-bernal-garc%C3%ADa-7a5472246/)
+- **LinkedIn**: [linkedin.com/in/pablobernal-dev](https://www.linkedin.com/in/pablobernal-dev/)
 - **GitHub**: [github.com/Figure0ut](https://github.com/Figure0ut)
 
 ---

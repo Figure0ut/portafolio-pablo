@@ -7,7 +7,7 @@ export const profileData = {
     email: 'pablobernalg.c@gmail.com',
     phone: '+57 3053140149',
     github: 'https://github.com/Figure0ut',
-    linkedin: 'https://www.linkedin.com/in/pablo-bernal-garc%C3%ADa-7a5472246/',
+    linkedin: 'https://www.linkedin.com/in/pablobernal-dev/',
     location: 'Medellín, Colombia',
     englishLevel: 'C1 Advanced (FCE Certified - Cambridge)',
   },
@@ -21,7 +21,7 @@ export const profileData = {
       title: 'StockAI — Centralized Inventory & Predictive AI',
       subtitle: 'Enterprise Inventory Analytics & AI Automated Restocking',
       liveDemo: 'https://stock-ai-phi-beryl.vercel.app/',
-      github: 'https://github.com/Figure0ut/stock-ai',
+      github: 'https://github.com/Figure0ut/StockAI',
       problem: {
         en: 'The company had no centralized inventory tracking system, leading to high stockout rates, manual restocking errors, and unoptimized capital allocation.',
         es: 'La empresa carecía de un sistema centralizado de inventario, generando altas tasas de desabastecimiento, errores manuales de reabastecimiento y capital inmovilizado.',
@@ -82,11 +82,21 @@ export const profileData = {
   ],
   experience: [
     {
-      role: { en: 'Interpreter', es: 'Intérprete Bilingüe' },
-      company: 'TelePerformance — Remote',
-      period: 'Apr 2026 – Present',
+      role: { en: 'IT Help Desk Support Specialist (L1)', es: 'Especialista de Soporte Help Desk (L1)' },
+      company: 'Lean Tech — Remote',
+      period: 'Oct 2026 – Present',
       description: {
-        en: 'Provide high-quality consecutive interpretation services for multiple industries including banking, medical, and accounting. Ensure maximum accuracy and assertiveness during critical messaging under high-pressure scenarios.',
+        en: 'Level 1 technical support for a US-based transportation management software (TMS) client built on Salesforce. Focused on EDI-related tickets: triaging, troubleshooting and escalating with clear documentation.',
+        es: 'Soporte técnico nivel 1 para un cliente estadounidense de software de gestión de transporte (TMS) sobre Salesforce. Enfocado en tickets de EDI: clasificación, diagnóstico y escalamiento con documentación clara.',
+      },
+      skills: ['EDI', 'Salesforce', 'Technical Support', 'Troubleshooting'],
+    },
+    {
+      role: { en: 'Interpreter', es: 'Intérprete Bilingüe' },
+      company: 'Teleperformance — Remote',
+      period: 'Apr 2026 – Oct 2026',
+      description: {
+        en: 'Provided high-quality consecutive interpretation services for multiple industries including banking, medical, and accounting. Ensured maximum accuracy and assertiveness during critical messaging under high-pressure scenarios.',
         es: 'Interpretación consecutiva de alta calidad para banca, medicina y contabilidad. Garantiza máxima precisión y asertividad en llamadas críticas bajo alta presión.',
       },
       skills: ['Assertive Communication', 'English C1', 'High-Pressure Resolution', 'Medical & Technical Terms'],
@@ -96,8 +106,8 @@ export const profileData = {
       company: 'iQor — Medellín, Colombia',
       period: 'Oct 2026 – Jan 2027',
       description: {
-        en: 'Managed high-volume customer line for Walmart handling 100+ daily calls. Maintained top efficiency with -03:30 AHT and a +97% Customer Satisfaction (CSAT) score.',
-        es: 'Gestión de línea de alto volumen para Walmart (+100 llamadas diarias). Excelente métrica de eficiencia (-03:30 AHT) y +97% en satisfacción del cliente (CSAT).',
+        en: 'Managed high-volume customer line for Walmart handling 100+ daily calls. Maintained top efficiency with an average handling time under 3:30 and a customer satisfaction (CSAT) score above 97%.',
+        es: 'Gestión de línea de alto volumen para Walmart (+100 llamadas diarias). Tiempo promedio de atención por debajo de 3:30 y satisfacción del cliente (CSAT) superior al 97%.',
       },
       skills: ['Customer Relations', 'Metrics Optimization', 'Problem Solving'],
     },
