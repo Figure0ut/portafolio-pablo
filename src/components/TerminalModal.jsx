@@ -113,11 +113,11 @@ export const TerminalModal = ({ isOpen, onClose }) => {
             text: `Available commands:
   - help      : Display available CLI commands
   - about     : Learn about Pablo Bernal (Figure0ut)
-  - projects  : List production case studies & live demos
-  - skills    : Detailed tech stack proficiency
+  - projects  : List projects & live demos
+  - skills    : Tools I work with
   - contact   : Direct email, LinkedIn, and GitHub links
   - snake     : Launch retro Snake Game inside terminal
-  - resume    : View/Download official CV
+  - resume    : Open LinkedIn profile
   - clear     : Clear terminal screen
   - exit      : Close interactive terminal modal`,
           })
@@ -131,10 +131,10 @@ export const TerminalModal = ({ isOpen, onClose }) => {
         case 'projects':
           newHistory.push({
             type: 'output',
-            text: `Featured Case Studies:
+            text: `Projects:
   1. StockAI      - Centralized Inventory & Predictive Analytics (React, FastAPI, Gemini AI, SQLite) -> ${profileData.projects[0].liveDemo}
-  2. Zénika Club  - Enterprise Platform Migration & Custom Management (React, Java, Spring, Postgres)
-  3. POS System   - Point of Sale & Loss Margin Optimization (Python, Django REST Framework, Postgres)`,
+  2. Zénika Club  - Management app replacing a legacy platform (React, Electron, Spring Boot, Postgres)
+  3. POS System   - Point of sale with inventory control (Python, Django REST Framework, Postgres)`,
           })
           break
         case 'skills':
@@ -161,7 +161,7 @@ export const TerminalModal = ({ isOpen, onClose }) => {
         case 'cv':
           newHistory.push({
             type: 'output',
-            text: 'Official CV PDF available. Opening LinkedIn / GitHub profile resources...',
+            text: 'Opening LinkedIn profile...',
           })
           window.open(profileData.personal.linkedin, '_blank')
           break
@@ -195,7 +195,7 @@ export const TerminalModal = ({ isOpen, onClose }) => {
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.9, y: 20 }}
           transition={{ duration: 0.2 }}
-          className="w-full max-w-2xl bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl shadow-cyan-950/50 overflow-hidden font-mono text-xs sm:text-sm"
+          className="w-full max-w-2xl bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl shadow-blue-950/50 overflow-hidden font-mono text-xs sm:text-sm"
         >
           {/* Terminal Header */}
           <div className="flex items-center justify-between px-4 py-3 bg-slate-950/90 border-b border-slate-800 select-none">
@@ -206,7 +206,7 @@ export const TerminalModal = ({ isOpen, onClose }) => {
                 <div className="w-3 h-3 rounded-full bg-emerald-500/80" />
               </div>
               <span className="text-slate-400 text-xs ml-2 flex items-center gap-1.5">
-                <TerminalIcon className="w-3.5 h-3.5 text-cyan-400" />
+                <TerminalIcon className="w-3.5 h-3.5 text-blue-400" />
                 figure0ut@portfolio: ~ {inSnakeMode ? '(Snake Mode)' : ''}
               </span>
             </div>
@@ -224,7 +224,7 @@ export const TerminalModal = ({ isOpen, onClose }) => {
               /* Playable Retro Snake Game Screen */
               <div className="flex flex-col items-center justify-center h-full gap-3">
                 <div className="flex items-center justify-between w-full max-w-[260px] text-xs font-mono">
-                  <span className="text-cyan-400 font-bold">SCORE: {score}</span>
+                  <span className="text-blue-400 font-bold">SCORE: {score}</span>
                   <span className="text-slate-500">PRESS Q TO EXIT</span>
                 </div>
 
@@ -249,9 +249,9 @@ export const TerminalModal = ({ isOpen, onClose }) => {
                         key={index}
                         className={`rounded-[2px] transition-colors ${
                           isHead
-                            ? 'bg-cyan-400 shadow-sm shadow-cyan-400'
+                            ? 'bg-blue-400 shadow-sm shadow-blue-400'
                             : isSnake
-                            ? 'bg-cyan-600/80'
+                            ? 'bg-blue-600/80'
                             : isFood
                             ? 'bg-emerald-400 animate-ping'
                             : 'bg-slate-900/40'
@@ -266,7 +266,7 @@ export const TerminalModal = ({ isOpen, onClose }) => {
                     <span className="text-red-400 font-bold">GAME OVER!</span>
                     <button
                       onClick={restartSnake}
-                      className="flex items-center gap-1 px-3 py-1 rounded-lg bg-cyan-500/20 text-cyan-400 border border-cyan-500/30 text-xs"
+                      className="flex items-center gap-1 px-3 py-1 rounded-lg bg-blue-500/20 text-blue-400 border border-blue-500/30 text-xs"
                     >
                       <RefreshCw className="w-3 h-3" /> Retry
                     </button>
@@ -283,7 +283,7 @@ export const TerminalModal = ({ isOpen, onClose }) => {
                 {history.map((item, index) => (
                   <div key={index} className="leading-relaxed">
                     {item.type === 'input' ? (
-                      <div className="flex items-center gap-2 text-cyan-400">
+                      <div className="flex items-center gap-2 text-blue-400">
                         <span className="text-emerald-400">figure0ut@dev:~$</span>
                         <span>{item.text}</span>
                       </div>
@@ -293,7 +293,7 @@ export const TerminalModal = ({ isOpen, onClose }) => {
                   </div>
                 ))}
 
-                <div className="flex items-center gap-2 pt-1 text-cyan-400">
+                <div className="flex items-center gap-2 pt-1 text-blue-400">
                   <span className="text-emerald-400">figure0ut@dev:~$</span>
                   <input
                     ref={inputRef}

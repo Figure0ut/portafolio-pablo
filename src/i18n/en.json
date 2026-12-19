@@ -1,64 +1,73 @@
 {
   "nav": {
-    "about": "About",
-    "projects": "Case Studies",
+    "projects": "Projects",
     "experience": "Experience",
-    "tech": "Tech Stack",
+    "tools": "Tools",
     "education": "Education",
     "contact": "Contact",
-    "resume": "Resume",
-    "terminal": "Terminal"
+    "terminal": "Terminal",
+    "skip": "Skip to content",
+    "langSwitch": "Español",
+    "langSwitchLabel": "View the site in Spanish",
+    "themeDark": "Use dark mode",
+    "themeLight": "Use light mode"
   },
   "hero": {
-    "badge": "Available for Full-Stack & Software Engineering Roles",
-    "greeting": "Hello, I'm",
-    "role": "Software Engineer & Full Stack Developer",
-    "subrole": "Bilingual (English C2) • React • Java • Python • AI",
-    "description": "Building resilient full-stack web applications, scalable backend microservices, and AI integrations. Combining a solid software engineering foundation with assertive communication forged in medical interpretation.",
-    "cta": {
-      "projects": "View Case Studies",
-      "contact": "Get in Touch",
-      "terminal": "Open Interactive Terminal",
-      "github": "GitHub Profile",
-      "linkedin": "LinkedIn Profile"
-    },
-    "metrics": {
-      "exp": "Years Software Dev",
-      "csat": "+97% CSAT Score",
-      "bilingual": "English C2 (EF SET)",
-      "status": "Available for Hire"
-    }
-  },
-  "about": {
-    "tagline": "ENGINEERING & ASSERTIVE COMMUNICATION",
-    "title": "Bridging Technical Innovation & Business Impact",
-    "card1Title": "Bilingual Medical & Tech Interpreter",
-    "card1Desc": "Over 2 years of high-pressure, critical communication experience (English C2). Translating complex domain logic into clear, assertive action.",
-    "card2Title": "Robust Full-Stack Architectures",
-    "card2Desc": "Proficient in React, Java, Spring Boot, Python, and FastAPI. Designing clean code systems, legacy platform migrations, and custom POS architectures.",
-    "card3Title": "AI & Data Science Integrations",
-    "card3Desc": "Building predictive analytics and workflow automation with Google Gemini AI, PostgreSQL, and Docker containerization."
+    "x12Label": "EDI X12 order",
+    "x12Note": "This is EDI, the format logistics companies use to send each other documents. I read it every day at work. Hover a segment to see its translation.",
+    "x12NoteTouch": "This is EDI, the format logistics companies use to send each other documents. I read it every day at work. Tap a segment to see its translation.",
+    "translation": "Translation",
+    "h_name": "I'm Pablo Bernal.",
+    "h_build": "I build full-stack software",
+    "h_and": " and translate between ",
+    "h_systems": "systems",
+    "h_langs": "languages",
+    "h_comma": ", ",
+    "h_people": "people",
+    "lede": "Developer in Medellín, Colombia, software engineering student at Tecnológico de Antioquia, and support specialist at Lean Tech, where I handle EDI tickets for a US logistics software company. English C2.",
+    "ctaProjects": "See projects",
+    "ctaEmail": "Email me",
+    "open": "Open to remote developer roles and freelance projects.",
+    "h_and2": " and ",
+    "h_end": "."
   },
   "projects": {
-    "tagline": "CASE STUDIES & PRODUCTS",
-    "title": "Featured Software Projects",
-    "problem": "Problem Statement",
-    "solution": "Solution & Architecture",
-    "metrics": "Key Business Impact",
-    "liveDemo": "Live Demo",
-    "githubRepo": "GitHub Repo"
+    "title": "Projects",
+    "intro": "Concrete problems and what I built to solve them.",
+    "problem": "The problem",
+    "solution": "What I built",
+    "stack": "Built with",
+    "demo": "Open demo",
+    "code": "View code",
+    "client": "Client project, no public demo."
   },
-  "theme": {
-    "light": "Switch to Light Mode",
-    "dark": "Switch to Dark Mode"
+  "experience": {
+    "title": "Experience"
   },
-  "language": {
-    "en": "English",
-    "es": "Spanish"
+  "tools": {
+    "title": "Tools",
+    "intro": "What I use in projects and at work."
+  },
+  "education": {
+    "title": "Education",
+    "degrees": "Studies",
+    "certs": "Certifications"
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Email is the fastest way to reach me.",
+    "or": "Or leave me a message here:",
+    "name": "Name",
+    "email": "Your email",
+    "message": "Message",
+    "messagePh": "Tell me about the role or project",
+    "send": "Send message",
+    "sending": "Sending…",
+    "sent": "Message sent. I'll reply to your email.",
+    "sendAnother": "Send another",
+    "error": "The message couldn't be sent. Email me directly at"
   },
   "footer": {
-    "tagline": "Pablo Bernal — Software Engineer, Full Stack Developer & Bilingual Interpreter.",
-    "rights": "All rights reserved.",
-    "builtWith": "Built with React 19, Tailwind v4 & Framer Motion"
+    "built": "Built with React, Vite and Tailwind. Code on GitHub."
   }
 }

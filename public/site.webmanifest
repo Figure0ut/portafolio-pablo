@@ -3,12 +3,12 @@
   "short_name": "Pablo Bernal",
   "icons": [
     {
-      "src": "/favicon.svg",
+      "src": "./favicon.svg",
       "sizes": "192x192 512x512",
       "type": "image/svg+xml"
     }
   ],
-  "theme_color": "#020617",
-  "background_color": "#020617",
+  "theme_color": "#eef0ec",
+  "background_color": "#eef0ec",
   "display": "standalone"
 }
