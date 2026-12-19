@@ -18,8 +18,11 @@ i18n
     interpolation: {
       escapeValue: false
     },
+    // English is the default. Spanish only when the visitor picks it
+    // (choice is remembered under a new key so old cached values don't apply).
     detection: {
-      order: ['localStorage', 'navigator'],
+      order: ['localStorage'],
+      lookupLocalStorage: 'lang',
       caches: ['localStorage']
     }
   })
